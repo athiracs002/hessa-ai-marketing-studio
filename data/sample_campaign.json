@@ -1,0 +1,163 @@
+{
+  "campaign_id": "demo-hf001-3day",
+  "product_id": "HF001",
+  "product_name": "V Notch Cross Collar Abaya - Dark Green",
+  "product_url": "https://www.hessafalasi.com/collections/abayas",
+  "campaign_name": "Architectural Calm — Demo Campaign",
+  "objective": "Product discovery",
+  "target_audience": "Luxury modest-fashion clientele in Dubai and the GCC",
+  "duration": 3,
+  "language": "bilingual",
+  "tone": "Elegant",
+  "theme": "Product launch",
+  "channel": "Instagram",
+  "strategy": "Cached offline demonstration campaign highlighting the clean V-notch cross-collar silhouette and deep dark green palette of HF001 across three editorial Instagram touchpoints, inviting boutique discovery at Dubai Design District (d3) and online.",
+  "key_messages": [
+    "Architectural V-notch cross-collar tailoring in composed dark green",
+    "Available at 1,800 AED via hessafalasi.com and Dubai Design District (d3)",
+    "Complimentary UAE Home Service appointments for personal fitting"
+  ],
+  "recommended_formats": [
+    "Reel",
+    "Carousel",
+    "Story"
+  ],
+  "cta_strategy": "Invite viewers to explore the piece online or arrange a private d3 boutique / UAE Home Service appointment.",
+  "recommended_kpis": [
+    "Product page visits",
+    "Content saves",
+    "Boutique appointment inquiries"
+  ],
+  "generation_time": 4.2,
+  "status": "draft",
+  "is_sample_demo": true,
+  "content_items": [
+    {
+      "content_id": "demo-item-1",
+      "campaign_id": "demo-hf001-3day",
+      "day_number": 1,
+      "content_format": "Reel",
+      "content_title": "The Line of the Collar",
+      "objective": "Product discovery",
+      "caption_english": "Composed architecture in motion. The V Notch Cross Collar Abaya in Dark Green balances clean lines with effortless movement — priced at 1,800 AED. Discover it online or at our Dubai Design District boutique.",
+      "caption_arabic": "توازن معماري أنيق في كل تفصيل. عباية الياقة المتقاطعة بلون أخضر داكن تجمع بين البساطة الراقية والانسيابية العصرية بسعر 1,800 درهم إماراتي. اكتشفيها عبر الموقع أو في بوتيك حي دبي للتصميم.",
+      "hashtags": [
+        "#HessaFalasi",
+        "#ModestLuxury",
+        "#DubaiDesignDistrict",
+        "#ContemporaryAbaya"
+      ],
+      "call_to_action": "Explore the collection at hessafalasi.com or visit d3 Building 2.",
+      "visual_direction": "Natural morning daylight inside a minimalist travertine gallery space; focus on the cross-collar geometry and dark green tone.",
+      "photography_direction": "50mm editorial portrait framing with soft window light grazing the collar seam.",
+      "reel_script": {
+        "reel_title": "The Line of the Collar",
+        "objective": "Product discovery",
+        "duration_seconds": 15,
+        "hook": "Close-up of the V-notch cross-collar silhouette emerging from soft architectural shadow.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "duration_seconds": 4,
+            "visual": "Slow macro glide across the V-notch cross-collar neckline in natural light.",
+            "camera_direction": "Slow lateral dolly-in",
+            "text_overlay": "Architectural Minimalism"
+          },
+          {
+            "scene_number": 2,
+            "duration_seconds": 6,
+            "visual": "Model walks across neutral stone floor showing full-length dark green drape.",
+            "camera_direction": "Full-length tracking shot",
+            "text_overlay": "V Notch Cross Collar Abaya"
+          },
+          {
+            "scene_number": 3,
+            "duration_seconds": 5,
+            "visual": "Three-quarter turn toward sunlight revealing clean sleeve fall and collar finish.",
+            "camera_direction": "Medium-wide static hold",
+            "text_overlay": "Dubai Design District · hessafalasi.com"
+          }
+        ],
+        "camera_direction": "Smooth 24fps stabilized gimbal with natural daylight exposure",
+        "text_overlays": [
+          "Architectural Minimalism",
+          "V Notch Cross Collar Abaya",
+          "Dubai Design District · hessafalasi.com"
+        ],
+        "audio_direction": "Subtle warm ambient piano and soft room acoustics",
+        "caption": "Composed architecture in motion.",
+        "cta": "Explore at hessafalasi.com"
+      },
+      "review_status": "draft"
+    },
+    {
+      "content_id": "demo-item-2",
+      "campaign_id": "demo-hf001-3day",
+      "day_number": 2,
+      "content_format": "Carousel",
+      "content_title": "Tailored Restraint — Detail Study",
+      "objective": "Product discovery",
+      "caption_english": "Every line has intention. Explore the quiet precision of our Dark Green V Notch Cross Collar Abaya (1,800 AED), designed for effortless transitions from day engagements to evening gatherings.",
+      "caption_arabic": "كل خط يحمل دلالة هادئة. استكشفي دقة التصميم في عباية الياقة المتقاطعة باللون الأخضر الداكن (1,800 درهم إماراتي) المصممة لإطلالة متوازنة من النهار إلى المساء.",
+      "hashtags": [
+        "#HessaFalasi",
+        "#LuxuryModestFashion",
+        "#UAEStyle",
+        "#EditorialModesty"
+      ],
+      "call_to_action": "Save this look and explore full details at hessafalasi.com.",
+      "visual_direction": "Four-frame minimalist editorial carousel alternating full-silhouette lookbook frames with collar close-ups.",
+      "photography_direction": "Clean off-white plaster backdrop matching ivory and taupe palette.",
+      "carousel_slides": [
+        {
+          "slide_number": 1,
+          "headline": "V Notch Cross Collar",
+          "visual_direction": "Full-length front editorial portrait in soft daylight",
+          "text_overlay": "Refined Everyday Form"
+        },
+        {
+          "slide_number": 2,
+          "headline": "Precision Neckline",
+          "visual_direction": "Tight detail crop of the cross-collar construction",
+          "text_overlay": "Clean Geometry"
+        },
+        {
+          "slide_number": 3,
+          "headline": "Deep Dark Green",
+          "visual_direction": "Side-profile silhouette capturing movement",
+          "text_overlay": "1,800 AED"
+        },
+        {
+          "slide_number": 4,
+          "headline": "Private Styling",
+          "visual_direction": "Boutique interior vignette in Dubai Design District",
+          "text_overlay": "d3 Building 2 · Home Service"
+        }
+      ],
+      "review_status": "draft"
+    },
+    {
+      "content_id": "demo-item-3",
+      "campaign_id": "demo-hf001-3day",
+      "day_number": 3,
+      "content_format": "Story",
+      "content_title": "Private Home Service & d3 Fitting",
+      "objective": "Boutique visits",
+      "caption_english": "Experience the V Notch Cross Collar Abaya in person. Visit our Dubai Design District boutique or arrange our complimentary UAE Home Service for private fitting and custom measurements.",
+      "caption_arabic": "عيشي تجربة اقتناء عباية الياقة المتقاطعة باللون الأخضر الداكن عن قرب. تفضلي بزيارة بوتيكنا في حي دبي للتصميم أو احجزي الخدمة المنزلية المجانية داخل الإمارات للقياس والتفصيل.",
+      "hashtags": [
+        "#HessaFalasi",
+        "#DubaiBoutique",
+        "#PrivateStyling"
+      ],
+      "call_to_action": "Message via WhatsApp +971 52 640 4072 to arrange your appointment.",
+      "visual_direction": "Three minimal vertical Story frames featuring garment rack styling, fitting detail, and boutique address card.",
+      "story_frames": [
+        "Frame 1: Morning sunlight over the Dark Green V Notch Cross Collar Abaya on a minimalist brass rail.",
+        "Frame 2: Close-up of tailoring measurement tape and clean collar line.",
+        "Frame 3: Clean ivory typography card inviting d3 Building 2 visits or UAE Home Service booking."
+      ],
+      "review_status": "draft"
+    }
+  ]
+}

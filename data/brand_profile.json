@@ -1,0 +1,46 @@
+{
+  "brand_name": "Hessa Falasi",
+  "description": "Contemporary luxury modest-fashion house founded in Dubai in 2011, blending fine fabrics, artistic embroidery, minimalism, and modern silhouettes across abayas, kaftans, thobes, travel wear, and sheilas.",
+  "industry": "Luxury modest fashion",
+  "brand_values": [
+    "Contemporary minimalism",
+    "Artisanal tailoring & fine fabrics",
+    "Modern modest elegance",
+    "Thoughtful sustainability (#ZeroWaste)"
+  ],
+  "brand_personality": [
+    "Refined",
+    "Elegant",
+    "Contemporary",
+    "Artistic"
+  ],
+  "marketing_tone": "Sophisticated, minimal, and editorial",
+  "communication_style": "Premium editorial storytelling with bilingual cultural fluency",
+  "primary_market": "UAE",
+  "secondary_market": "GCC",
+  "target_audiences": [
+    "Luxury modest-fashion clientele in Dubai and the UAE",
+    "GCC shoppers seeking contemporary seasonal & Ramadan evening wear",
+    "Discerning travelers looking for effortless modest resort silhouettes"
+  ],
+  "supported_languages": [
+    "English",
+    "Arabic"
+  ],
+  "prohibited_claims": [
+    "Unverified discounts, flash sales, or promotional codes",
+    "Fabricated product prices, materials, or colours",
+    "Unsubstantiated scarcity claims (e.g., selling out fast)",
+    "Guaranteed engagement or sales performance promises"
+  ],
+  "source_urls": [
+    "https://www.hessafalasi.com",
+    "https://www.instagram.com/hessafalasi/"
+  ],
+  "boutique_location": "Dubai Design District (d3), Building 2, Dubai, UAE",
+  "verified_services": [
+    "Complimentary UAE Home Service appointments for trying on collections and custom tailoring",
+    "Online e-commerce ordering in AED",
+    "WhatsApp client concierge (+971 52 640 4072)"
+  ]
+}
